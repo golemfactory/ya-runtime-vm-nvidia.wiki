@@ -14,4 +14,7 @@ Only 2 directories should be persistent:
 - Yagna data directory
 - Provider data directory
 
+### Networking
+
+Yagna connects to relay server which address is resolved using SRV record `_net_relay._udp.dev.golem.network`. Currently it points to `yacn2.dev.golem.network:7477`
 
