@@ -16,5 +16,6 @@ Only 2 directories should be persistent:
 
 ### Networking
 
-Yagna connects to relay server which address is resolved using SRV record `_net_relay._udp.dev.golem.network`. Currently it points to `yacn2.dev.golem.network:7477`
+Yagna connects to relay server which address is resolved using SRV record `_net_relay._udp.dev.golem.network`. Currently it points to `yacn2.dev.golem.network:7477`.
+Yagna communicates with other Nodes p2p if it has publicly exposed port 11500 (ENV: `YA_NET_BIND_URL=udp://0.0.0.0:11500`). Exposing this port is optional but preferred.
 
