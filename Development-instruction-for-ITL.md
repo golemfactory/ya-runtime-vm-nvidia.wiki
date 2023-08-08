@@ -7,6 +7,10 @@
 3. Install `ya-runtime-wm-nvidia` using [instruction](https://github.com/golemfactory/ya-runtime-vm-nvidia#installation)
 4. Run provider to verify ([instruction](https://github.com/golemfactory/yagna/blob/master/docs/provider/installing-exeunit.md#verifying-if-exeunit-is-visible-for-agent))
 
+## Provider architecture
+
+[Documentation](https://github.com/golemfactory/yagna/blob/master/docs/provider/architecture.md#provider-architecture)
+
 ## Important configuration
 
 The list of directories used by Provider is listed [here](https://github.com/golemfactory/yagna/blob/master/docs/provider/overview.md#provider-directories).
