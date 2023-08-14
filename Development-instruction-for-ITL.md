@@ -27,3 +27,9 @@ For p2p networking UDP protocol is used:
 Local endpoints that shouldn't be exposed to external world:
 - Yagna REST API (ENV: `YAGNA_API_URL=http://127.0.0.1:7465`)
 - GSB (`GSB_URL=tcp://127.0.0.1:7464` if tcp is used instead of unix sockets)
+
+## Provider wallet
+
+There are 2 ways to configure Provider's wallet (receiver address):
+- Set `YA_ACCOUNT` env variable to account address (`export YA_ACCOUNT=0x95369fc6fd02afeca110b9c32a21fb8ad899ee0a`)
+- Use command line parameter `--account` (`ya-provider run --account 0x95369fc6fd02afeca110b9c32a21fb8ad899ee0a` or `golemsp run --account 0x95369fc6fd02afeca110b9c32a21fb8ad899ee0a`)
