@@ -30,9 +30,10 @@ Local endpoints that shouldn't be exposed to external world:
 
 ## Provider wallet
 
-There are 2 ways to configure Provider's wallet (receiver address):
+There are 3 ways to configure Provider's wallet (receiver address):
 - Set `YA_ACCOUNT` env variable to account address (`export YA_ACCOUNT=0x95369fc6fd02afeca110b9c32a21fb8ad899ee0a`)
 - Use command line parameter `--account` (`ya-provider run --account 0x95369fc6fd02afeca110b9c32a21fb8ad899ee0a` or `golemsp run --account 0x95369fc6fd02afeca110b9c32a21fb8ad899ee0a`)
+- Set persistent configuration `golemsp settings set --account 0x95369fc6fd02afeca110b9c32a21fb8ad899ee0a`
 
 ## Non-interactive setup
 
