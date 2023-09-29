@@ -2,7 +2,7 @@
 
 ## Installing and verifying
 
-1. Install Golem according to the [instruction](https://github.com/golemfactory/yagna/blob/master/docs/provider/overview.md#installation) using `pre-rel-v0.13.0-rc16` and default runtimes.
+1. Install Golem according to the [instruction](https://github.com/golemfactory/yagna/blob/master/docs/provider/overview.md#installation) using `pre-rel-v0.13.0-rc18` and default runtimes.
 2. Configure PCI pass-through manually
 3. Install `ya-runtime-wm-nvidia` using [instruction](https://github.com/golemfactory/ya-runtime-vm-nvidia#installation)
 4. Run provider to verify ([instruction](https://github.com/golemfactory/yagna/blob/master/docs/provider/installing-exeunit.md#verifying-if-exeunit-is-visible-for-agent)). You should see `vm-nvidia` runtime initialized.
@@ -37,7 +37,7 @@ There are 3 ways to configure Provider's wallet (receiver address):
 
 ## Non-interactive setup
 
-Available only in `pre-rel-v0.13.0-rc16`.
+Available only in `pre-rel-v0.13.0-rc18`.
 
 `golemsp setup --no-interactive` runs setup without requiring user input. All values are set to default values.
 To provide necessary configuration you can run `golemsp settings set` with parameters:
