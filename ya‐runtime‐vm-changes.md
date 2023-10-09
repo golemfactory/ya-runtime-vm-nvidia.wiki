@@ -5,4 +5,4 @@
     - Currently Live USB image is using qemu from system (ubuntu 22.04)
 - [ ] Support multiple `--pci-device` options
 - ~(to be confirmed) Add second `-initrd` option with `modules.cpio.gz` if exists~
-- [ ] Load `/nvidia.ko` when relevant
+- [x] Load `/nvidia.ko` when relevant
